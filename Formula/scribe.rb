@@ -5,7 +5,7 @@
 class Scribe < Formula
   desc "LLM-managed personal knowledge base tooling"
   homepage "https://github.com/oliver-kriska/scribe"
-  version "0.7.10"
+  version "0.7.11"
   license "MIT"
 
   depends_on "git"
@@ -13,16 +13,16 @@ class Scribe < Formula
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/oliver-kriska/scribe/releases/download/v0.7.10/scribe_0.7.10_darwin_amd64.tar.gz"
-      sha256 "845366512514e8b5484f0c6cee15a101bf8e845febe97e239ff2ac8a3487e5f0"
+      url "https://github.com/oliver-kriska/scribe/releases/download/v0.7.11/scribe_0.7.11_darwin_amd64.tar.gz"
+      sha256 "1790e3c273f095a903b65974f03527d6da3788351f54fd168ce1d9fbaf1b2882"
 
       define_method(:install) do
         bin.install "scribe"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/oliver-kriska/scribe/releases/download/v0.7.10/scribe_0.7.10_darwin_arm64.tar.gz"
-      sha256 "af6beeade6bd9657a35d2f427923d30612207b672613d8fd8d1e84b2cdfaf714"
+      url "https://github.com/oliver-kriska/scribe/releases/download/v0.7.11/scribe_0.7.11_darwin_arm64.tar.gz"
+      sha256 "445cc0dd1f30df0c1f5d5a709fe695bd6a481734c3e91ee238b28cb7f9a8f09a"
 
       define_method(:install) do
         bin.install "scribe"
@@ -32,15 +32,15 @@ class Scribe < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/oliver-kriska/scribe/releases/download/v0.7.10/scribe_0.7.10_linux_amd64.tar.gz"
-      sha256 "518404e16d88639a8ef16a591fb543c71cc772a4917ff2f7f8b09cae55e565de"
+      url "https://github.com/oliver-kriska/scribe/releases/download/v0.7.11/scribe_0.7.11_linux_amd64.tar.gz"
+      sha256 "b469d2835446f51405525ca6f86aa65797c456cbbdff1bd337f426249b772b6c"
       define_method(:install) do
         bin.install "scribe"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/oliver-kriska/scribe/releases/download/v0.7.10/scribe_0.7.10_linux_arm64.tar.gz"
-      sha256 "e663f1763d434c853d1c30ef7214424d6669f414d17956be036b51ed32cd39c0"
+      url "https://github.com/oliver-kriska/scribe/releases/download/v0.7.11/scribe_0.7.11_linux_arm64.tar.gz"
+      sha256 "2bf3284cae8a38d8db53676a6590c03d2a24566a28250bb512234bccc67b332e"
       define_method(:install) do
         bin.install "scribe"
       end
